@@ -8,6 +8,8 @@ https://zhuanlan.zhihu.com/p/51025305 基于视觉的移动机器人避障
 
 文献搜索google+google scholar!!
 
+https://botstest.com/ 机器人学习资料索引，可按任务查找模型、数据集和评测基准。
+
 https://scholar.google.com.hk/scholar?hl=en&as_sdt=0%2C5&q=manipulator+obstacle+avoidance&btnG= (例manipulator obstacle avoidance; mujoco cloth, etc)
 
 https://blog.csdn.net/gsls200808/article/details/84311845 windows连接ubuntu18.04VNC远程配置
